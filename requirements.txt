@@ -1,0 +1,45 @@
+# Telegram бот
+aiogram==3.2.0
+aiohttp==3.12.14
+
+# База данных
+sqlalchemy==2.0.23
+alembic==1.12.1
+psycopg2-binary==2.9.7  # для PostgreSQL
+# или для async: asyncpg==0.28.0
+
+# Парсинг
+requests==2.32.4
+beautifulsoup4==4.12.2
+lxml==4.9.3
+feedparser==6.0.10
+selenium==4.15.0  # для сложных сайтов с JS
+webdriver-manager==4.0.1
+
+# Валидация данных
+pydantic==2.5.0
+pydantic-extra-types==2.1.0
+
+# API для сокращения текста (варианты)
+openai==1.3.0  # для GPT API
+anthropic==0.7.4  # для Claude API
+cohere==4.34  # для Cohere API
+huggingface_hub==0.19.4  # для бесплатных моделей
+
+# Веб-фреймворк (для админки/API)
+fastapi==0.121.2
+uvicorn[standard]==0.24.0
+jinja2==3.1.6  # для шаблонов
+
+# Утилиты
+python-dotenv==1.0.0
+schedule==1.2.0  # для планировщика
+asyncio-mqtt==0.11.0  # для фоновых задач
+redis==5.0.1  # для кеша и очередей
+
+# Логирование
+loguru==0.7.2
+
+# HTTP клиенты
+httpx==0.25.2  # async HTTP client
+aiofiles==23.2.1  # для async работы с файлами
